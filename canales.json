@@ -1,5 +1,5 @@
 {
-  "activo": false,
+  "activo": true,
   "mensaje": "Estamos actualizando los canales. Volvemos en unos minutos.",
   "canales": [
     {
