@@ -9,7 +9,7 @@
         "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8",
         "http://181.224.255.210:8001/play/a0pk/index.m3u8?hls"
       ],
-      "logoUrl": "https://github.com/llFranchyll/franteve/blob/main/logo/Latina.png",
+      "logoUrl": "https://github.com/llFranchyll/franteve/blob/main/logo/Latina.png?raw=true",
       "seccion": "Perú"
     },
     {
@@ -19,7 +19,7 @@
         "http://190.93.224.42/AMERICA-TV/index.m3u8",
         "http://205.235.6.29:8000/play/a0ut/index.m3u8?hls"
       ],
-      "logoUrl": "https://github.com/llFranchyll/franteve/blob/main/logo/AmericaTv.png",
+      "logoUrl": "https://github.com/llFranchyll/franteve/blob/main/logo/AmericaTv.png?raw=true",
       "seccion": "Perú"
     },
     {
