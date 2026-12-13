@@ -60,6 +60,15 @@
       ],
       "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png",
       "seccion": "Perú"
+    },
+    {
+      "id": "7",
+      "nombre": "ESPN 1",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/espn.png?raw=true",
+      "seccion": "Perú"
     }
   ]
 }
