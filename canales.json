@@ -1,0 +1,38 @@
+{
+  "activo": true,
+  "mensaje": "Estamos actualizando los canales. Volvemos en unos minutos.",
+  "canales": [
+    {
+      "id": "1",
+      "nombre": "Latina",
+      "urls": [
+        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8",
+        "http://181.224.255.220:8081/play/a0pk/index.m3u8?hls"
+      ],
+      "logoUrl": "https://i.imgur.com/...",
+      "seccion": "Perú"
+    },
+    {
+      "id": "2",
+      "nombre": "América Televisión",
+      "urls": [
+        "http://190.93.126.42/AMERICA-TV/index.m3u8",
+        "http://201.230.0.29:8000/play/a0u7/index.m3u8?hls"
+      ],
+      "logoUrl": "https://i.imgur.com/h9npf2Y.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "3",
+      "nombre": "Liga 1 Max",
+      "urls": [
+        "http://38.190.130.202:8000/play/a013/index.m3u8", 
+        "http://190.119.143.218:8000/play/a02e/index.m3u8",
+        "http://190.60.15.66:8000/play/a04y/index.m3u8",
+        "http://38.226.48.6:8000/play/a0x2/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Uxrr2qP.png",
+      "seccion": "Perú"
+    }
+  ]
+}
