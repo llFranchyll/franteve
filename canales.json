@@ -108,6 +108,15 @@
     },
     {
       "id": "12",
+      "nombre": "Movistar Plus Perú",
+      "urls": [
+        "http://190.108.83.69:8000/play/a086/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/JVbpSxr.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "13",
       "nombre": "Nativa",
       "urls": [
         "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8"
@@ -116,7 +125,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "13",
+      "id": "14",
       "nombre": "Panamericana",
       "urls": [
         "http://190.93.224.42/PANAMERICANA/index.m3u8"
@@ -125,7 +134,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "14",
+      "id": "15",
       "nombre": "RPP TV",
       "urls": [
         "http://190.93.224.42/RPP/index.m3u8"
@@ -134,7 +143,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "15",
+      "id": "16",
       "nombre": "TV Libertad",
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/playlist.m3u8"
@@ -143,7 +152,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "16",
+      "id": "17",
       "nombre": "TV Perú Noticias",
       "urls": [
         "http://38.52.200.209:8000/play/a02d/index.m3u8"
@@ -152,7 +161,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "17",
+      "id": "18",
       "nombre": "USMP TV",
       "urls": [
         "http://190.93.224.42/USMP/index.m3u8"
@@ -161,7 +170,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "18",
+      "id": "19",
       "nombre": "Viva TV",
       "urls": [
         "http://38.252.208.34:40000/play/a0ex/index.m3u8"
@@ -170,7 +179,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "19",
+      "id": "20",
       "nombre": "Willax",
       "urls": [
         "http://190.93.224.42/WILLAX/index.m3u8"
@@ -179,7 +188,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "20",
+      "id": "21",
       "nombre": "B4U Music APAC",
       "urls": [
         "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8"
@@ -188,7 +197,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "21",
+      "id": "22",
       "nombre": "CCTV-Storm Music",
       "urls": [
         "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
@@ -197,7 +206,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "22",
+      "id": "23",
       "nombre": "Coreano by CJ ENM",
       "urls": [
         "https://jmp2.uk/stvp-ES1700003C6"
@@ -206,7 +215,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "23",
+      "id": "24",
       "nombre": "K-Drama+",
       "urls": [
         "https://jmp2.uk/stvp-ESBD4100001DU"
@@ -215,7 +224,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "24",
+      "id": "25",
       "nombre": "K-POP by CJ ENM",
       "urls": [
         "https://jmp2.uk/stvp-ES3900001QG"
@@ -224,7 +233,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "25",
+      "id": "26",
       "nombre": "Kpop Mix",
       "urls": [
         "https://cloud.tvomix.com/KPOPMIX/index.m3u8"
@@ -233,7 +242,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "26",
+      "id": "27",
       "nombre": "KPOP TV Play",
       "urls": [
         "https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8"
@@ -242,7 +251,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "27",
+      "id": "28",
       "nombre": "Mundo Series",
       "urls": [
         "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8"
@@ -251,7 +260,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "28",
+      "id": "29",
       "nombre": "Navez Mix TV",
       "urls": [
         "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8"
@@ -260,7 +269,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "29",
+      "id": "30",
       "nombre": "NEW K-MOVIES (SUB)",
       "urls": [
         "https://jmp2.uk/stvp-ES170000433"
@@ -269,7 +278,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "30",
+      "id": "31",
       "nombre": "NEW KPOP",
       "urls": [
         "https://jmp2.uk/stvp-ES1700005ME"
@@ -278,7 +287,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "31",
+      "id": "32",
       "nombre": "Rakuten VIKI (SUB)",
       "urls": [
         "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
@@ -287,7 +296,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "32",
+      "id": "33",
       "nombre": "Rakuten Viky",
       "urls": [
         "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
@@ -296,7 +305,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "33",
+      "id": "34",
       "nombre": "Series K-Comedia Romántica",
       "urls": [
         "https://jmp2.uk/stvp-ES200041FT"
@@ -305,7 +314,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "34",
+      "id": "35",
       "nombre": "Series K-Drama",
       "urls": [
         "https://jmp2.uk/stvp-ES200040YF"
@@ -314,7 +323,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "35",
+      "id": "36",
       "nombre": "Vive Kanal D Drama",
       "urls": [
         "https://jmp2.uk/plu-639751f81a36b400072b8f5a.m3u8"
@@ -323,7 +332,7 @@
       "seccion": "DORAMAS"
     },
     {
-      "id": "36",
+      "id": "37",
       "nombre": "Claro Sports Latinoamérica",
       "urls": [
         "http://181.79.87.132:8000/play/a0dr/index.m3u8"
@@ -332,7 +341,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "37",
+      "id": "38",
       "nombre": "DSports 2 Latinoamérica",
       "urls": [
         "http://201.240.104.137:8000/play/dtv2/index.m3u8"
@@ -341,7 +350,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "38",
+      "id": "39",
       "nombre": "DSports Latinoamérica",
       "urls": [
         "http://190.117.20.37:8000/play/a08d/index.m3u8"
@@ -350,7 +359,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "39",
+      "id": "40",
       "nombre": "DSports+ Latinoamérica",
       "urls": [
         "http://201.240.104.137:8000/play/dtvmas/index.m3u8"
@@ -359,7 +368,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "40",
+      "id": "41",
       "nombre": "ESPN 1",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8"
@@ -368,7 +377,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "41",
+      "id": "42",
       "nombre": "ESPN 2 Sur",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn2_new/playlist.m3u8"
@@ -377,7 +386,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "42",
+      "id": "43",
       "nombre": "ESPN 3",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn3_new/playlist.m3u8"
@@ -386,7 +395,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "43",
+      "id": "44",
       "nombre": "ESPN 4",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn4_new/playlist.m3u8"
@@ -395,7 +404,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "44",
+      "id": "45",
       "nombre": "ESPN 5",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn5_new/playlist.m3u8"
@@ -404,7 +413,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "45",
+      "id": "46",
       "nombre": "ESPN 6",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn6_new/playlist.m3u8"
@@ -413,7 +422,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "46",
+      "id": "47",
       "nombre": "ESPN 7",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8"
@@ -422,7 +431,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "47",
+      "id": "48",
       "nombre": "ESPN Premium Argentina",
       "urls": [
         "http://45.188.229.33:8000/play/a1di/index.m3u8"
@@ -431,7 +440,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "48",
+      "id": "49",
       "nombre": "ESPN Premium Chile",
       "urls": [
         "http://38.252.208.34:40000/play/a0mi/index.m3u8"
@@ -440,7 +449,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "49",
+      "id": "50",
       "nombre": "Golf Channel Latinoamérica",
       "urls": [
         "http://45.185.163.75:8000/play/a0fo/index.m3u8"
@@ -449,7 +458,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "50",
+      "id": "51",
       "nombre": "PX Sports México",
       "urls": [
         "http://187.245.231.227:8000/play/a0si/index.m3u8"
@@ -458,7 +467,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "51",
+      "id": "52",
       "nombre": "TNT Sports Chile",
       "urls": [
         "http://38.252.208.34:40000/play/a0se/index.m3u8"
@@ -467,7 +476,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "52",
+      "id": "53",
       "nombre": "TNT Sports Premium Chile",
       "urls": [
         "http://38.252.208.34:40000/play/a0mb/index.m3u8"
@@ -476,7 +485,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "53",
+      "id": "54",
       "nombre": "TUDN México",
       "urls": [
         "http://45.5.118.139:8000/play/a05p/index.m3u8"
@@ -485,7 +494,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "54",
+      "id": "55",
       "nombre": "TyC Sports Argentina",
       "urls": [
         "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8"
@@ -494,7 +503,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "55",
+      "id": "56",
       "nombre": "TyC Sports Latinoamérica",
       "urls": [
         "http://45.186.254.75:8000/play/a08n/index.m3u8"
@@ -503,7 +512,7 @@
       "seccion": "FUTBOL"
     },
     {
-      "id": "56",
+      "id": "57",
       "nombre": "AMC",
       "urls": [
         "https://streaming.onnethn.com/AMC/playlist.m3u8"
@@ -512,7 +521,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "57",
+      "id": "58",
       "nombre": "AMC Series",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8"
@@ -521,7 +530,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "58",
+      "id": "59",
       "nombre": "AXN",
       "urls": [
         "https://streaming.onnethn.com/AXN_HD/playlist.m3u8"
@@ -530,7 +539,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "59",
+      "id": "60",
       "nombre": "Cinecanal",
       "urls": [
         "https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8"
@@ -539,7 +548,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "60",
+      "id": "61",
       "nombre": "Cinemax",
       "urls": [
         "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
@@ -548,7 +557,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "61",
+      "id": "62",
       "nombre": "DHE",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8"
@@ -557,7 +566,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "62",
+      "id": "63",
       "nombre": "Europa Europa",
       "urls": [
         "http://38.224.231.176:8000/play/a07f/index.m3u8"
@@ -566,7 +575,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "63",
+      "id": "64",
       "nombre": "Film & Arts",
       "urls": [
         "http://38.224.231.176:8000/play/a09e/index.m3u8"
@@ -575,7 +584,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "64",
+      "id": "65",
       "nombre": "FX",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8"
@@ -584,7 +593,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "65",
+      "id": "66",
       "nombre": "Sony Channel",
       "urls": [
         "https://streaming.onnethn.com/SONY_HD/playlist.m3u8"
@@ -593,7 +602,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "66",
+      "id": "67",
       "nombre": "Sony Movies",
       "urls": [
         "http://177.234.218.66:8084/play/a07l/index.m3u8"
@@ -602,7 +611,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "67",
+      "id": "68",
       "nombre": "Space",
       "urls": [
         "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8"
@@ -611,7 +620,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "68",
+      "id": "69",
       "nombre": "Star Channel",
       "urls": [
         "https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8"
@@ -620,7 +629,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "69",
+      "id": "70",
       "nombre": "Studio Universal",
       "urls": [
         "https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8"
@@ -629,7 +638,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "70",
+      "id": "71",
       "nombre": "TCM",
       "urls": [
         "https://streaming.onnethn.com/TCM_HD/playlist.m3u8"
@@ -638,7 +647,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "71",
+      "id": "72",
       "nombre": "TNT",
       "urls": [
         "http://38.224.48.4:8000/play/a0ol/index.m3u8"
@@ -647,7 +656,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "72",
+      "id": "73",
       "nombre": "TNT Series",
       "urls": [
         "https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8"
@@ -656,7 +665,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "73",
+      "id": "74",
       "nombre": "Universal TV",
       "urls": [
         "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8"
@@ -665,7 +674,7 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "74",
+      "id": "75",
       "nombre": "USA Network",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8"
@@ -674,22 +683,13 @@
       "seccion": "PELICULAS"
     },
     {
-      "id": "75",
+      "id": "76",
       "nombre": "Warner Channel",
       "urls": [
         "http://45.186.254.75:8000/play/a012/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/3oXslzy.png",
       "seccion": "PELICULAS"
-    },
-    {
-      "id": "76",
-      "nombre": "Kanal D Drama",
-      "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/kanald_new/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/yYsiGHE.png",
-      "seccion": "NOVELAS"
     },
     {
       "id": "77",
@@ -792,15 +792,6 @@
     },
     {
       "id": "88",
-      "nombre": "Movistar Plus Perú",
-      "urls": [
-        "http://190.108.83.69:8000/play/a086/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/JVbpSxr.png",
-      "seccion": "ENTRETENIMIENTO"
-    },
-    {
-      "id": "89",
       "nombre": "HBO",
       "urls": [
         "http://38.190.100.202:8000/play/a0bc/index.m3u8"
@@ -809,7 +800,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "90",
+      "id": "89",
       "nombre": "HBO 2",
       "urls": [
         "http://38.190.100.202:8000/play/a04d/index.m3u8"
@@ -818,7 +809,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "91",
+      "id": "90",
       "nombre": "HBO Family",
       "urls": [
         "http://38.190.100.202:8000/play/a0ba/index.m3u8"
@@ -827,7 +818,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "92",
+      "id": "91",
       "nombre": "HBO Mundi",
       "urls": [
         "http://38.190.100.202:8000/play/a07q/index.m3u8"
@@ -836,7 +827,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "93",
+      "id": "92",
       "nombre": "HBO Pop",
       "urls": [
         "http://38.190.100.202:8000/play/a017/index.m3u8"
@@ -845,7 +836,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "94",
+      "id": "93",
       "nombre": "HBO Signature",
       "urls": [
         "http://38.190.100.202:8000/play/a06r/index.m3u8"
@@ -854,7 +845,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "95",
+      "id": "94",
       "nombre": "HBO Xtreme",
       "urls": [
         "http://38.190.100.202:8000/play/a01d/index.m3u8"
@@ -863,7 +854,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "96",
+      "id": "95",
       "nombre": "HBO+ Plus",
       "urls": [
         "http://38.190.100.202:8000/play/a0bd/index.m3u8"
@@ -872,7 +863,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "97",
+      "id": "96",
       "nombre": "Universal Cinema",
       "urls": [
         "http://38.190.100.202:8000/play/a04z/index.m3u8"
@@ -881,7 +872,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "98",
+      "id": "97",
       "nombre": "Universal Comedy",
       "urls": [
         "http://38.190.100.202:8000/play/a04s/index.m3u8"
@@ -890,7 +881,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "99",
+      "id": "98",
       "nombre": "Universal Crime",
       "urls": [
         "http://38.190.100.202:8000/play/a05s/index.m3u8"
@@ -899,7 +890,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "100",
+      "id": "99",
       "nombre": "Universal Premiere",
       "urls": [
         "http://38.190.100.202:8000/play/a04p/index.m3u8"
@@ -908,7 +899,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "101",
+      "id": "100",
       "nombre": "Universal Reality",
       "urls": [
         "http://38.190.100.202:8000/play/a04r/index.m3u8"
@@ -917,7 +908,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "102",
+      "id": "101",
       "nombre": "Bandamax",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8"
@@ -926,7 +917,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "103",
+      "id": "102",
       "nombre": "De Película",
       "urls": [
         "http://187.245.231.227:8000/play/a0v4/index.m3u8"
@@ -935,7 +926,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "104",
+      "id": "103",
       "nombre": "Golden",
       "urls": [
         "https://streaming.onnethn.com/GOLDEN_HD/playlist.m3u8"
@@ -944,7 +935,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "105",
+      "id": "104",
       "nombre": "Golden Edge",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8"
@@ -953,7 +944,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "106",
+      "id": "105",
       "nombre": "Golden Plus",
       "urls": [
         "http://38.7.197.119:4000/play/a008/index.m3u8"
@@ -962,7 +953,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "107",
+      "id": "106",
       "nombre": "Las Estrellas",
       "urls": [
         "https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8"
@@ -971,7 +962,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "108",
+      "id": "107",
       "nombre": "Telehit",
       "urls": [
         "http://177.234.218.66:8084/play/a07s/index.m3u8"
@@ -980,7 +971,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "109",
+      "id": "108",
       "nombre": "Telehit Música",
       "urls": [
         "http://177.234.218.66:8084/play/a071/index.m3u8"
@@ -989,7 +980,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "110",
+      "id": "109",
       "nombre": "TL Novelas",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/tlnovelas_new/playlist.m3u8"
@@ -998,7 +989,7 @@
       "seccion": "VIX"
     },
     {
-      "id": "111",
+      "id": "110",
       "nombre": "Univisión",
       "urls": [
         "https://streaming.onnethn.com/UNIVISION/playlist.m3u8"
