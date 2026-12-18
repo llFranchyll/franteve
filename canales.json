@@ -4,16 +4,6 @@
   "canales": [
     {
       "id": "1",
-      "nombre": "Latina",
-      "urls": [
-        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8",
-        "http://181.224.255.210:8001/play/a0pk/index.m3u8?hls"
-      ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/Latina.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "2",
       "nombre": "América Televisión",
       "urls": [
         "http://190.93.224.42/AMERICA-TV/index.m3u8",
@@ -23,28 +13,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "3",
-      "nombre": "Liga 1 Max",
-      "urls": [
-        "http://38.190.100.202:8000/play/a013/index.m3u8", 
-        "http://190.119.143.218:8000/play/a0ge/index.m3u8",
-        "http://190.60.59.60:8000/play/a0sv/index.m3u8",
-        "http://38.224.48.4:8000/play/a0x2/index.m3u8"
-      ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/L1%20Max.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "4",
-      "nombre": "Panamericana",
-      "urls": [
-        "http://190.93.224.42/PANAMERICANA/index.m3u8"
-      ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/panamericana.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "5",
+      "id": "2",
       "nombre": "ATV",
       "urls": [
         "http://181.224.255.210:8001/play/a0s6/index.m3u8?hls"
@@ -53,43 +22,16 @@
       "seccion": "Perú"
     },
     {
-      "id": "6",
-      "nombre": "RPP TV",
+      "id": "3",
+      "nombre": "Canal IPe",
       "urls": [
-        "http://190.93.224.42/RPP/index.m3u8"
+        "http://38.52.200.209:8000/play/a02e/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png",
+      "logoUrl": "https://i.imgur.com/ndS5v9H.png",
       "seccion": "Perú"
     },
     {
-      "id": "7",
-      "nombre": "ESPN 1",
-      "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8"
-      ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/espn.png?raw=true",
-      "seccion": "Perú"
-    },
-     {
-      "id": "8",
-      "nombre": "Rakuten Viky",
-      "urls": [
-        "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
-      ],
-      "logoUrl": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg",
-      "seccion": "Dorama"
-    },
-    {
-      "id": "9",
-      "nombre": "Willax",
-      "urls": [
-        "http://190.93.224.42/WILLAX/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/xbgEdK7.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "10",
+      "id": "4",
       "nombre": "Canal N",
       "urls": [
         "http://190.108.83.69:8000/play/a07r/index.m3u8"
@@ -98,7 +40,7 @@
       "seccion": "Perú"
     },
     {
-      "id": "11",
+      "id": "5",
       "nombre": "Exitosa",
       "urls": [
         "http://190.93.224.42/EXITOSA/index.m3u8"
@@ -107,25 +49,34 @@
       "seccion": "Perú"
     },
     {
-      "id": "12",
-      "nombre": "Vive Kanal D Drama",
+      "id": "6",
+      "nombre": "Global",
       "urls": [
-        "https://jmp2.uk/plu-639751f81a36b400072b8f5a.m3u8"
+        "http://190.93.224.42/GLOBAL/index.m3u8"
       ],
-      "logoUrl": "https://images.pluto.tv/channels/639751f81a36b400072b8f5a/colorLogoPNG.png",
-      "seccion": "Dorama"
-    },
-    {
-      "id": "13",
-      "nombre": "Viva TV",
-      "urls": [
-        "http://38.252.208.34:40000/play/a0ex/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/KZDAx7Z.png",
+      "logoUrl": "https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/198.png",
       "seccion": "Perú"
     },
     {
-      "id": "14",
+      "id": "7",
+      "nombre": "Juntos",
+      "urls": [
+        "http://45.70.201.81:8000/play/a019/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/tLpVClt.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "8",
+      "nombre": "Justicia TV",
+      "urls": [
+        "http://190.93.224.42/JUSTICIA-TV/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/yjClr2L.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "9",
       "nombre": "La Tele",
       "urls": [
         "http://190.93.224.42/LA-TELE/index.m3u8"
@@ -134,12 +85,61 @@
       "seccion": "Perú"
     },
     {
-      "id": "15",
-      "nombre": "Global",
+      "id": "10",
+      "nombre": "Latina",
       "urls": [
-        "http://190.93.224.42/GLOBAL/index.m3u8"
+        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8",
+        "http://181.224.255.210:8001/play/a0pk/index.m3u8?hls"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/198.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/Latina.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "11",
+      "nombre": "Liga 1 Max",
+      "urls": [
+        "http://38.190.100.202:8000/play/a013/index.m3u8",
+        "http://190.119.143.218:8000/play/a0ge/index.m3u8",
+        "http://190.60.59.60:8000/play/a0sv/index.m3u8",
+        "http://38.224.48.4:8000/play/a0x2/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/L1%20Max.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "12",
+      "nombre": "Nativa",
+      "urls": [
+        "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/EMAERXB.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "13",
+      "nombre": "Panamericana",
+      "urls": [
+        "http://190.93.224.42/PANAMERICANA/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/panamericana.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "14",
+      "nombre": "RPP TV",
+      "urls": [
+        "http://190.93.224.42/RPP/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "15",
+      "nombre": "TV Libertad",
+      "urls": [
+        "https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/XlJAom4.png",
       "seccion": "Perú"
     },
     {
@@ -153,33 +153,6 @@
     },
     {
       "id": "17",
-      "nombre": "Canal IPe",
-      "urls": [
-        "http://38.52.200.209:8000/play/a02e/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/ndS5v9H.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "18",
-      "nombre": "TV Libertad",
-      "urls": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/XlJAom4.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "19",
-      "nombre": "Juntos",
-      "urls": [
-        "http://45.70.201.81:8000/play/a019/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/tLpVClt.png",
-      "seccion": "Perú"
-    },
-    {
-      "id": "20",
       "nombre": "USMP TV",
       "urls": [
         "http://190.93.224.42/USMP/index.m3u8"
@@ -188,328 +161,355 @@
       "seccion": "Perú"
     },
     {
-      "id": "21",
-      "nombre": "Justicia TV",
+      "id": "18",
+      "nombre": "Viva TV",
       "urls": [
-        "http://190.93.224.42/JUSTICIA-TV/index.m3u8"
+        "http://38.252.208.34:40000/play/a0ex/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/yjClr2L.png",
+      "logoUrl": "https://i.imgur.com/KZDAx7Z.png",
       "seccion": "Perú"
+    },
+    {
+      "id": "19",
+      "nombre": "Willax",
+      "urls": [
+        "http://190.93.224.42/WILLAX/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/xbgEdK7.png",
+      "seccion": "Perú"
+    },
+    {
+      "id": "20",
+      "nombre": "B4U Music APAC",
+      "urls": [
+        "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8"
+      ],
+      "logoUrl": "",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "21",
+      "nombre": "CCTV-Storm Music",
+      "urls": [
+        "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
+      ],
+      "logoUrl": "",
+      "seccion": "DORAMAS"
     },
     {
       "id": "22",
-      "nombre": "Nativa",
+      "nombre": "Coreano by CJ ENM",
       "urls": [
-        "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8"
+        "https://jmp2.uk/stvp-ES1700003C6"
       ],
-      "logoUrl": "https://i.imgur.com/EMAERXB.png",
-      "seccion": "Perú"
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20250826T004843SQUARE.png",
+      "seccion": "DORAMAS"
     },
     {
       "id": "23",
+      "nombre": "K-Drama+",
+      "urls": [
+        "https://jmp2.uk/stvp-ESBD4100001DU"
+      ],
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD4100001DU_20251013T053448SQUARE.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "24",
+      "nombre": "K-POP by CJ ENM",
+      "urls": [
+        "https://jmp2.uk/stvp-ES3900001QG"
+      ],
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3900001QG_20251125T101427SQUARE.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "25",
+      "nombre": "Kpop Mix",
+      "urls": [
+        "https://cloud.tvomix.com/KPOPMIX/index.m3u8"
+      ],
+      "logoUrl": "https://tvomix.com/Logos/Kpopmix.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "26",
+      "nombre": "KPOP TV Play",
+      "urls": [
+        "https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Tf0vweF.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "27",
+      "nombre": "Mundo Series",
+      "urls": [
+        "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8"
+      ],
+      "logoUrl": "https://i.ibb.co/gLXM64Zm/Mundo-series.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "28",
+      "nombre": "Navez Mix TV",
+      "urls": [
+        "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8"
+      ],
+      "logoUrl": "",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "29",
+      "nombre": "NEW K-MOVIES (SUB)",
+      "urls": [
+        "https://jmp2.uk/stvp-ES170000433"
+      ],
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "30",
+      "nombre": "NEW KPOP",
+      "urls": [
+        "https://jmp2.uk/stvp-ES1700005ME"
+      ],
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "31",
+      "nombre": "Rakuten VIKI (SUB)",
+      "urls": [
+        "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
+      ],
+      "logoUrl": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "32",
+      "nombre": "Rakuten Viky",
+      "urls": [
+        "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
+      ],
+      "logoUrl": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "33",
+      "nombre": "Series K-Comedia Romántica",
+      "urls": [
+        "https://jmp2.uk/stvp-ES200041FT"
+      ],
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "34",
+      "nombre": "Series K-Drama",
+      "urls": [
+        "https://jmp2.uk/stvp-ES200040YF"
+      ],
+      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "35",
+      "nombre": "Vive Kanal D Drama",
+      "urls": [
+        "https://jmp2.uk/plu-639751f81a36b400072b8f5a.m3u8"
+      ],
+      "logoUrl": "https://images.pluto.tv/channels/639751f81a36b400072b8f5a/colorLogoPNG.png",
+      "seccion": "DORAMAS"
+    },
+    {
+      "id": "36",
       "nombre": "Claro Sports Latinoamérica",
       "urls": [
         "http://181.79.87.132:8000/play/a0dr/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/9cbS34v.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "24",
-      "nombre": "DSports Latinoamérica",
-      "urls": [
-        "http://190.117.20.37:8000/play/a08d/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/Yc9SKZL.png",
-      "seccion": "¡FÚTBOL!"
-    },
-    {
-      "id": "25",
+      "id": "37",
       "nombre": "DSports 2 Latinoamérica",
       "urls": [
         "http://201.240.104.137:8000/play/dtv2/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/1bD3N9i.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "26",
+      "id": "38",
+      "nombre": "DSports Latinoamérica",
+      "urls": [
+        "http://190.117.20.37:8000/play/a08d/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Yc9SKZL.png",
+      "seccion": "FUTBOL"
+    },
+    {
+      "id": "39",
       "nombre": "DSports+ Latinoamérica",
       "urls": [
         "http://201.240.104.137:8000/play/dtvmas/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/pZdQV0z.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "27",
+      "id": "40",
+      "nombre": "ESPN 1",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/espn.png?raw=true",
+      "seccion": "FUTBOL"
+    },
+    {
+      "id": "41",
       "nombre": "ESPN 2 Sur",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn2_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/sH9dKbE.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "28",
+      "id": "42",
       "nombre": "ESPN 3",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn3_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/g3lIRHC.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "29",
+      "id": "43",
       "nombre": "ESPN 4",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn4_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/0Vlzzvl.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "30",
+      "id": "44",
       "nombre": "ESPN 5",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn5_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/z6IFmFB.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "31",
+      "id": "45",
       "nombre": "ESPN 6",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn6_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/1W6bl8N.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "32",
+      "id": "46",
       "nombre": "ESPN 7",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/yml1rj6.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "33",
+      "id": "47",
       "nombre": "ESPN Premium Argentina",
       "urls": [
         "http://45.188.229.33:8000/play/a1di/index.m3u8"
       ],
       "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "34",
+      "id": "48",
       "nombre": "ESPN Premium Chile",
       "urls": [
         "http://38.252.208.34:40000/play/a0mi/index.m3u8"
       ],
       "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "35",
+      "id": "49",
       "nombre": "Golf Channel Latinoamérica",
       "urls": [
         "http://45.185.163.75:8000/play/a0fo/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/QlCpUjz.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "36",
+      "id": "50",
       "nombre": "PX Sports México",
       "urls": [
         "http://187.245.231.227:8000/play/a0si/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/odVx6Qk.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "37",
+      "id": "51",
       "nombre": "TNT Sports Chile",
       "urls": [
         "http://38.252.208.34:40000/play/a0se/index.m3u8"
       ],
       "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "38",
+      "id": "52",
       "nombre": "TNT Sports Premium Chile",
       "urls": [
         "http://38.252.208.34:40000/play/a0mb/index.m3u8"
       ],
       "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0404.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "39",
+      "id": "53",
       "nombre": "TUDN México",
       "urls": [
         "http://45.5.118.139:8000/play/a05p/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/tGSegwf.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "40",
+      "id": "54",
       "nombre": "TyC Sports Argentina",
       "urls": [
         "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8"
       ],
       "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "41",
+      "id": "55",
       "nombre": "TyC Sports Latinoamérica",
       "urls": [
         "http://45.186.254.75:8000/play/a08n/index.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/GR5yP8t.png",
-      "seccion": "¡FÚTBOL!"
+      "seccion": "FUTBOL"
     },
     {
-      "id": "42",
+      "id": "56",
       "nombre": "AMC",
       "urls": [
         "https://streaming.onnethn.com/AMC/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/eIqVLpG.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "43",
-      "nombre": "Cinecanal",
-      "urls": [
-        "https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/2SFbCY0.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "44",
-      "nombre": "Cinemax",
-      "urls": [
-        "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/jQN8dGw.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "45",
-      "nombre": "DHE",
-      "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8"
-      ],
-      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/513.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "46",
-      "nombre": "Europa Europa",
-      "urls": [
-        "http://38.224.231.176:8000/play/a07f/index.m3u8"
-      ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "47",
-      "nombre": "Film & Arts",
-      "urls": [
-        "http://38.224.231.176:8000/play/a09e/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/Q5AhJrY.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "48",
-      "nombre": "FX",
-      "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/BBneTyq.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "49",
-      "nombre": "Sony Channel",
-      "urls": [
-        "https://streaming.onnethn.com/SONY_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/AJyvFDv.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "50",
-      "nombre": "Sony Movies",
-      "urls": [
-        "http://177.234.218.66:8084/play/a07l/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/9atrqOq.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "51",
-      "nombre": "Space",
-      "urls": [
-        "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "52",
-      "nombre": "Star Channel",
-      "urls": [
-        "https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/9XM4AEC.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "53",
-      "nombre": "Studio Universal",
-      "urls": [
-        "https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/Cb2W5QY.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "54",
-      "nombre": "TCM",
-      "urls": [
-        "https://streaming.onnethn.com/TCM_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/vtGCzlq.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "55",
-      "nombre": "TNT",
-      "urls": [
-        "http://38.224.48.4:8000/play/a0ol/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/n0jeyY2.png",
-      "seccion": "CINE & SERIES"
-    },
-    {
-      "id": "56",
-      "nombre": "Warner Channel",
-      "urls": [
-        "http://45.186.254.75:8000/play/a012/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/3oXslzy.png",
-      "seccion": "CINE & SERIES"
+      "seccion": "PELICULAS"
     },
     {
       "id": "57",
@@ -518,7 +518,7 @@
         "https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/KNH86Pb.png",
-      "seccion": "CINE & SERIES"
+      "seccion": "PELICULAS"
     },
     {
       "id": "58",
@@ -527,37 +527,163 @@
         "https://streaming.onnethn.com/AXN_HD/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/SEAq1Zo.png",
-      "seccion": "CINE & SERIES"
+      "seccion": "PELICULAS"
     },
     {
       "id": "59",
+      "nombre": "Cinecanal",
+      "urls": [
+        "https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/2SFbCY0.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "60",
+      "nombre": "Cinemax",
+      "urls": [
+        "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/jQN8dGw.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "61",
+      "nombre": "DHE",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/513.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "62",
+      "nombre": "Europa Europa",
+      "urls": [
+        "http://38.224.231.176:8000/play/a07f/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "63",
+      "nombre": "Film & Arts",
+      "urls": [
+        "http://38.224.231.176:8000/play/a09e/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Q5AhJrY.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "64",
+      "nombre": "FX",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/BBneTyq.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "65",
+      "nombre": "Sony Channel",
+      "urls": [
+        "https://streaming.onnethn.com/SONY_HD/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/AJyvFDv.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "66",
+      "nombre": "Sony Movies",
+      "urls": [
+        "http://177.234.218.66:8084/play/a07l/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/9atrqOq.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "67",
+      "nombre": "Space",
+      "urls": [
+        "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8"
+      ],
+      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "68",
+      "nombre": "Star Channel",
+      "urls": [
+        "https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/9XM4AEC.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "69",
+      "nombre": "Studio Universal",
+      "urls": [
+        "https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Cb2W5QY.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "70",
+      "nombre": "TCM",
+      "urls": [
+        "https://streaming.onnethn.com/TCM_HD/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/vtGCzlq.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "71",
+      "nombre": "TNT",
+      "urls": [
+        "http://38.224.48.4:8000/play/a0ol/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/n0jeyY2.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "72",
       "nombre": "TNT Series",
       "urls": [
         "https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/Q0Bm7js.png",
-      "seccion": "CINE & SERIES"
+      "seccion": "PELICULAS"
     },
     {
-      "id": "60",
+      "id": "73",
       "nombre": "Universal TV",
       "urls": [
         "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/qLTp2jn.png",
-      "seccion": "CINE & SERIES"
+      "seccion": "PELICULAS"
     },
     {
-      "id": "61",
+      "id": "74",
       "nombre": "USA Network",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8"
       ],
       "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1219.png",
-      "seccion": "CINE & SERIES"
+      "seccion": "PELICULAS"
     },
     {
-      "id": "62",
+      "id": "75",
+      "nombre": "Warner Channel",
+      "urls": [
+        "http://45.186.254.75:8000/play/a012/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/3oXslzy.png",
+      "seccion": "PELICULAS"
+    },
+    {
+      "id": "76",
       "nombre": "Kanal D Drama",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/kanald_new/playlist.m3u8"
@@ -566,7 +692,7 @@
       "seccion": "NOVELAS"
     },
     {
-      "id": "63",
+      "id": "77",
       "nombre": "Discovery ID",
       "urls": [
         "https://streaming.onnethn.com/ID/playlist.m3u8"
@@ -575,7 +701,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "64",
+      "id": "78",
       "nombre": "Discovery Science",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/discoveryscience_new/playlist.m3u8"
@@ -584,7 +710,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "65",
+      "id": "79",
       "nombre": "Discovery Theater",
       "urls": [
         "http://45.186.254.75:8000/play/a0fp/index.m3u8"
@@ -593,7 +719,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "66",
+      "id": "80",
       "nombre": "Discovery TLC",
       "urls": [
         "https://streaming.onnethn.com/TLC/playlist.m3u8"
@@ -602,7 +728,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "67",
+      "id": "81",
       "nombre": "Discovery Turbo",
       "urls": [
         "https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8"
@@ -611,7 +737,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "68",
+      "id": "82",
       "nombre": "Discovery World",
       "urls": [
         "http://38.190.100.202:8000/play/a05w/index.m3u8"
@@ -620,16 +746,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "69",
-      "nombre": "History Channel",
-      "urls": [
-        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/sC2tH5r.png",
-      "seccion": "CULTURA"
-    },
-    {
-      "id": "70",
+      "id": "83",
       "nombre": "History 2",
       "urls": [
         "http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/400974.m3u8"
@@ -638,7 +755,16 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "71",
+      "id": "84",
+      "nombre": "History Channel",
+      "urls": [
+        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/sC2tH5r.png",
+      "seccion": "CULTURA"
+    },
+    {
+      "id": "85",
       "nombre": "Love Nature",
       "urls": [
         "https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8"
@@ -647,7 +773,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "72",
+      "id": "86",
       "nombre": "National Geographic",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/natgeo_new/playlist.m3u8"
@@ -656,7 +782,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "73",
+      "id": "87",
       "nombre": "Sun Channel",
       "urls": [
         "http://187.102.210.46/sunchannel/index.m3u8"
@@ -665,7 +791,7 @@
       "seccion": "CULTURA"
     },
     {
-      "id": "74",
+      "id": "88",
       "nombre": "Movistar Plus Perú",
       "urls": [
         "http://190.108.83.69:8000/play/a086/index.m3u8"
@@ -674,7 +800,7 @@
       "seccion": "ENTRETENIMIENTO"
     },
     {
-      "id": "75",
+      "id": "89",
       "nombre": "HBO",
       "urls": [
         "http://38.190.100.202:8000/play/a0bc/index.m3u8"
@@ -683,7 +809,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "76",
+      "id": "90",
       "nombre": "HBO 2",
       "urls": [
         "http://38.190.100.202:8000/play/a04d/index.m3u8"
@@ -692,7 +818,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "77",
+      "id": "91",
       "nombre": "HBO Family",
       "urls": [
         "http://38.190.100.202:8000/play/a0ba/index.m3u8"
@@ -701,7 +827,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "78",
+      "id": "92",
       "nombre": "HBO Mundi",
       "urls": [
         "http://38.190.100.202:8000/play/a07q/index.m3u8"
@@ -710,7 +836,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "79",
+      "id": "93",
       "nombre": "HBO Pop",
       "urls": [
         "http://38.190.100.202:8000/play/a017/index.m3u8"
@@ -719,7 +845,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "80",
+      "id": "94",
       "nombre": "HBO Signature",
       "urls": [
         "http://38.190.100.202:8000/play/a06r/index.m3u8"
@@ -728,7 +854,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "81",
+      "id": "95",
       "nombre": "HBO Xtreme",
       "urls": [
         "http://38.190.100.202:8000/play/a01d/index.m3u8"
@@ -737,7 +863,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "82",
+      "id": "96",
       "nombre": "HBO+ Plus",
       "urls": [
         "http://38.190.100.202:8000/play/a0bd/index.m3u8"
@@ -746,7 +872,7 @@
       "seccion": "HBO"
     },
     {
-      "id": "83",
+      "id": "97",
       "nombre": "Universal Cinema",
       "urls": [
         "http://38.190.100.202:8000/play/a04z/index.m3u8"
@@ -755,7 +881,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "84",
+      "id": "98",
       "nombre": "Universal Comedy",
       "urls": [
         "http://38.190.100.202:8000/play/a04s/index.m3u8"
@@ -764,7 +890,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "85",
+      "id": "99",
       "nombre": "Universal Crime",
       "urls": [
         "http://38.190.100.202:8000/play/a05s/index.m3u8"
@@ -773,7 +899,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "86",
+      "id": "100",
       "nombre": "Universal Premiere",
       "urls": [
         "http://38.190.100.202:8000/play/a04p/index.m3u8"
@@ -782,7 +908,7 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "87",
+      "id": "101",
       "nombre": "Universal Reality",
       "urls": [
         "http://38.190.100.202:8000/play/a04r/index.m3u8"
@@ -791,220 +917,94 @@
       "seccion": "UNIVERSAL+"
     },
     {
-      "id": "88",
-      "nombre": "Las Estrellas",
-      "urls": [
-        "https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/q7cPWEH.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "89",
-      "nombre": "Univisión",
-      "urls": [
-        "https://streaming.onnethn.com/UNIVISION/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/hzLPW3U.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "90",
-      "nombre": "De Película",
-      "urls": [
-        "http://187.245.231.227:8000/play/a0v4/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/5qNYRyw.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "91",
-      "nombre": "Golden",
-      "urls": [
-        "https://streaming.onnethn.com/GOLDEN_HD/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/YSDAO2F.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "92",
-      "nombre": "Golden Edge",
-      "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/F9Y2vIW.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "93",
-      "nombre": "Golden Plus",
-      "urls": [
-        "http://38.7.197.119:4000/play/a008/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/5sA66eS.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "94",
-      "nombre": "TL Novelas",
-      "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/tlnovelas_new/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/caDwoaV.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "95",
-      "nombre": "Telehit",
-      "urls": [
-        "http://177.234.218.66:8084/play/a07s/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/FpyseUz.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "96",
-      "nombre": "Telehit Música",
-      "urls": [
-        "http://177.234.218.66:8084/play/a071/index.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/4r6GG0s.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "97",
+      "id": "102",
       "nombre": "Bandamax",
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8"
       ],
       "logoUrl": "https://i.imgur.com/d8ZTUSI.png",
-      "seccion": "VIX INT."
-    },
-    {
-      "id": "98",
-      "nombre": "Series K-Drama",
-      "urls": [
-        "https://jmp2.uk/stvp-ES200040YF"
-      ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png",
-      "seccion": "Doramas / Asia"
-    },
-    {
-      "id": "99",
-      "nombre": "NEW KPOP",
-      "urls": [
-        "https://jmp2.uk/stvp-ES1700005ME"
-      ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png",
-      "seccion": "Doramas / Asia"
-    },
-    {
-      "id": "100",
-      "nombre": "K-Drama+",
-      "urls": [
-        "https://jmp2.uk/stvp-ESBD4100001DU"
-      ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD4100001DU_20251013T053448SQUARE.png",
-      "seccion": "Doramas / Asia"
-    },
-    {
-      "id": "101",
-      "nombre": "Series K-Comedia Romántica",
-      "urls": [
-        "https://jmp2.uk/stvp-ES200041FT"
-      ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png",
-      "seccion": "Doramas / Asia"
-    },
-    {
-      "id": "102",
-      "nombre": "KPOP TV Play",
-      "urls": [
-        "https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8"
-      ],
-      "logoUrl": "https://i.imgur.com/Tf0vweF.png",
-      "seccion": "Doramas / Asia"
+      "seccion": "VIX"
     },
     {
       "id": "103",
-      "nombre": "Coreano by CJ ENM",
+      "nombre": "De Película",
       "urls": [
-        "https://jmp2.uk/stvp-ES1700003C6"
+        "http://187.245.231.227:8000/play/a0v4/index.m3u8"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20250826T004843SQUARE.png",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/5qNYRyw.png",
+      "seccion": "VIX"
     },
     {
       "id": "104",
-      "nombre": "Mundo Series",
+      "nombre": "Golden",
       "urls": [
-        "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8"
+        "https://streaming.onnethn.com/GOLDEN_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.ibb.co/gLXM64Zm/Mundo-series.png",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/YSDAO2F.png",
+      "seccion": "VIX"
     },
     {
       "id": "105",
-      "nombre": "K-POP by CJ ENM",
+      "nombre": "Golden Edge",
       "urls": [
-        "https://jmp2.uk/stvp-ES3900001QG"
+        "https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3900001QG_20251125T101427SQUARE.png",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/F9Y2vIW.png",
+      "seccion": "VIX"
     },
     {
       "id": "106",
-      "nombre": "NEW K-MOVIES (SUB)",
+      "nombre": "Golden Plus",
       "urls": [
-        "https://jmp2.uk/stvp-ES170000433"
+        "http://38.7.197.119:4000/play/a008/index.m3u8"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/5sA66eS.png",
+      "seccion": "VIX"
     },
     {
       "id": "107",
-      "nombre": "Rakuten VIKI (SUB)",
+      "nombre": "Las Estrellas",
       "urls": [
-        "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
+        "https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/q7cPWEH.png",
+      "seccion": "VIX"
     },
     {
       "id": "108",
-      "nombre": "Kpop Mix",
+      "nombre": "Telehit",
       "urls": [
-        "https://cloud.tvomix.com/KPOPMIX/index.m3u8"
+        "http://177.234.218.66:8084/play/a07s/index.m3u8"
       ],
-      "logoUrl": "https://tvomix.com/Logos/Kpopmix.png",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/FpyseUz.png",
+      "seccion": "VIX"
     },
     {
       "id": "109",
-      "nombre": "CCTV-Storm Music",
+      "nombre": "Telehit Música",
       "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
+        "http://177.234.218.66:8084/play/a071/index.m3u8"
       ],
-      "logoUrl": "",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/4r6GG0s.png",
+      "seccion": "VIX"
     },
     {
       "id": "110",
-      "nombre": "B4U Music APAC",
+      "nombre": "TL Novelas",
       "urls": [
-        "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8"
+        "https://cablered.iptvperu.tv:1936/cablered/tlnovelas_new/playlist.m3u8"
       ],
-      "logoUrl": "",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/caDwoaV.png",
+      "seccion": "VIX"
     },
     {
       "id": "111",
-      "nombre": "Navez Mix TV",
+      "nombre": "Univisión",
       "urls": [
-        "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8"
+        "https://streaming.onnethn.com/UNIVISION/playlist.m3u8"
       ],
-      "logoUrl": "",
-      "seccion": "Doramas / Asia"
+      "logoUrl": "https://i.imgur.com/hzLPW3U.png",
+      "seccion": "VIX"
     }
   ]
 }
