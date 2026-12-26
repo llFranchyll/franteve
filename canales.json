@@ -10,7 +10,7 @@
         "http://181.224.255.210:8001/play/a0pj/index.m3u8?hls",
         "http://200.59.191.177:8000/play/a0q0/index.m3u8?hls "
       ],
-      "logoUrl": "https://github.com/llFranchyll/franteve/blob/main/logo/AmericaTv.png?raw=true",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Am%C3%A9rica%20Televisi%C3%B3n.png",
       "seccion": "Perú"
     },
     {
@@ -19,7 +19,7 @@
       "urls": [
         "http://181.224.255.210:8001/play/a0s6/index.m3u8?hls"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0003.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/ATV.png",
       "seccion": "Perú"
     },
     {
@@ -28,7 +28,7 @@
       "urls": [
         "http://38.52.200.209:8000/play/a02e/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/ndS5v9H.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Canal%20IPe.png",
       "seccion": "Perú"
     },
     {
@@ -37,7 +37,7 @@
       "urls": [
         "http://190.108.83.69:8000/play/a07r/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/ZLPPVn9.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Canal%20N.png",
       "seccion": "Perú"
     },
     {
@@ -46,7 +46,7 @@
       "urls": [
         "http://190.93.224.42/EXITOSA/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/9iTOQ3Q.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Exitosa.png",
       "seccion": "Perú"
     },
     {
@@ -55,7 +55,7 @@
       "urls": [
         "http://190.93.224.42/GLOBAL/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/198.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Global.png",
       "seccion": "Perú"
     },
     {
@@ -64,7 +64,7 @@
       "urls": [
         "http://45.70.201.81:8000/play/a019/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/tLpVClt.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Juntos.png",
       "seccion": "Perú"
     },
     {
@@ -73,7 +73,7 @@
       "urls": [
         "http://190.93.224.42/JUSTICIA-TV/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/yjClr2L.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Justicia%20TV.png",
       "seccion": "Perú"
     },
     {
@@ -82,7 +82,7 @@
       "urls": [
         "http://190.93.224.42/LA-TELE/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Pw9EiXe.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/La%20Tele.png",
       "seccion": "Perú"
     },
     {
@@ -92,7 +92,7 @@
         "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8",
         "http://181.224.255.210:8001/play/a0pk/index.m3u8?hls"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/Latina.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Latina.png",
       "seccion": "Perú"
     },
     {
@@ -104,7 +104,7 @@
         "http://190.60.59.60:8000/play/a0sv/index.m3u8",
         "http://38.224.48.4:8000/play/a0x2/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/L1%20Max.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Liga%201%20Max.png",
       "seccion": "Perú"
     },
     {
@@ -113,7 +113,7 @@
       "urls": [
         "http://190.108.83.69:8000/play/a086/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/JVbpSxr.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Movistar%20Plus%20Per%C3%BA.png",
       "seccion": "Perú"
     },
     {
@@ -122,7 +122,7 @@
       "urls": [
         "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/EMAERXB.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Nativa.png",
       "seccion": "Perú"
     },
     {
@@ -131,7 +131,7 @@
       "urls": [
         "http://190.93.224.42/PANAMERICANA/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/panamericana.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Panamericana.png",
       "seccion": "Perú"
     },
     {
@@ -140,7 +140,7 @@
       "urls": [
         "http://190.93.224.42/RPP/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/RPP%20TV.png",
       "seccion": "Perú"
     },
     {
@@ -149,7 +149,7 @@
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/XlJAom4.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/TV%20Libertad.png",
       "seccion": "Perú"
     },
     {
@@ -158,7 +158,7 @@
       "urls": [
         "http://38.52.200.209:8000/play/a02d/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Z5LEjHC.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/TV%20Per%C3%BA%20Noticias.png",
       "seccion": "Perú"
     },
     {
@@ -167,7 +167,7 @@
       "urls": [
         "http://190.93.224.42/USMP/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/YWt5g54.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/USMP%20TV.png",
       "seccion": "Perú"
     },
     {
@@ -176,7 +176,7 @@
       "urls": [
         "http://38.252.208.34:40000/play/a0ex/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/KZDAx7Z.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Viva%20TV.png",
       "seccion": "Perú"
     },
     {
@@ -185,7 +185,7 @@
       "urls": [
         "http://190.93.224.42/WILLAX/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/xbgEdK7.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Willax.png",
       "seccion": "Perú"
     },
     {
@@ -212,7 +212,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ES1700003C6"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20250826T004843SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Coreano%20by%20CJ%20ENM.png",
       "seccion": "DORAMAS"
     },
     {
@@ -221,7 +221,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ESBD4100001DU"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD4100001DU_20251013T053448SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/K-Drama%2B.png",
       "seccion": "DORAMAS"
     },
     {
@@ -230,7 +230,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ES3900001QG"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3900001QG_20251125T101427SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/K-POP%20by%20CJ%20ENM.png",
       "seccion": "DORAMAS"
     },
     {
@@ -239,7 +239,7 @@
       "urls": [
         "https://cloud.tvomix.com/KPOPMIX/index.m3u8"
       ],
-      "logoUrl": "https://tvomix.com/Logos/Kpopmix.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Kpop%20Mix.png",
       "seccion": "DORAMAS"
     },
     {
@@ -248,7 +248,7 @@
       "urls": [
         "https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Tf0vweF.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/KPOP%20TV%20Play.png",
       "seccion": "DORAMAS"
     },
     {
@@ -257,7 +257,7 @@
       "urls": [
         "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8"
       ],
-      "logoUrl": "https://i.ibb.co/gLXM64Zm/Mundo-series.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Mundo%20Series.png",
       "seccion": "DORAMAS"
     },
     {
@@ -275,7 +275,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ES170000433"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/NEW%20K-MOVIES%20(SUB).png",
       "seccion": "DORAMAS"
     },
     {
@@ -284,7 +284,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ES1700005ME"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/NEW%20KPOP.png",
       "seccion": "DORAMAS"
     },
     {
@@ -293,7 +293,7 @@
       "urls": [
         "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
       ],
-      "logoUrl": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Rakuten%20VIKI%20(SUB).png",
       "seccion": "DORAMAS"
     },
     {
@@ -302,7 +302,7 @@
       "urls": [
         "https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8"
       ],
-      "logoUrl": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Rakuten%20Viky.png",
       "seccion": "DORAMAS"
     },
     {
@@ -311,7 +311,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ES200041FT"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Series%20K-Comedia%20Rom%C3%A1ntica.png",
       "seccion": "DORAMAS"
     },
     {
@@ -320,7 +320,7 @@
       "urls": [
         "https://jmp2.uk/stvp-ES200040YF"
       ],
-      "logoUrl": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Series%20K-Drama.png",
       "seccion": "DORAMAS"
     },
     {
@@ -329,7 +329,7 @@
       "urls": [
         "https://jmp2.uk/plu-639751f81a36b400072b8f5a.m3u8"
       ],
-      "logoUrl": "https://images.pluto.tv/channels/639751f81a36b400072b8f5a/colorLogoPNG.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Vive%20Kanal%20D%20Drama.png",
       "seccion": "DORAMAS"
     },
     {
@@ -338,7 +338,7 @@
       "urls": [
         "http://181.79.87.132:8000/play/a0dr/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/9cbS34v.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/Claro%20Sports%20Latinoam%C3%A9rica.png",
       "seccion": "FUTBOL"
     },
     {
@@ -347,7 +347,7 @@
       "urls": [
         "http://201.240.104.137:8000/play/dtv2/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/1bD3N9i.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/DSports%202%20Latinoam%C3%A9rica.png",
       "seccion": "FUTBOL"
     },
     {
@@ -356,7 +356,7 @@
       "urls": [
         "http://190.117.20.37:8000/play/a08d/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Yc9SKZL.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/DSports%20Latinoam%C3%A9rica.png",
       "seccion": "FUTBOL"
     },
     {
@@ -365,7 +365,7 @@
       "urls": [
         "http://201.240.104.137:8000/play/dtvmas/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/pZdQV0z.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/DSports%2B%20Latinoam%C3%A9rica.png",
       "seccion": "FUTBOL"
     },
     {
@@ -374,7 +374,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/logo/espn.png?raw=true",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%201.png",
       "seccion": "FUTBOL"
     },
     {
@@ -383,7 +383,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn2_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/sH9dKbE.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%202%20Sur.png",
       "seccion": "FUTBOL"
     },
     {
@@ -392,7 +392,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn3_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/g3lIRHC.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%203.png",
       "seccion": "FUTBOL"
     },
     {
@@ -401,7 +401,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn4_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/0Vlzzvl.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%204.png",
       "seccion": "FUTBOL"
     },
     {
@@ -410,7 +410,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn5_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/z6IFmFB.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%205.png",
       "seccion": "FUTBOL"
     },
     {
@@ -419,7 +419,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn6_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/1W6bl8N.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%206.png",
       "seccion": "FUTBOL"
     },
     {
@@ -428,7 +428,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/yml1rj6.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%207.png",
       "seccion": "FUTBOL"
     },
     {
@@ -437,7 +437,7 @@
       "urls": [
         "http://45.188.229.33:8000/play/a1di/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%20Premium%20Argentina.png",
       "seccion": "FUTBOL"
     },
     {
@@ -446,7 +446,7 @@
       "urls": [
         "http://38.252.208.34:40000/play/a0mi/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/ESPN%20Premium%20Chile.png",
       "seccion": "FUTBOL"
     },
     {
@@ -455,7 +455,7 @@
       "urls": [
         "http://45.185.163.75:8000/play/a0fo/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/QlCpUjz.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/Golf%20Channel%20Latinoam%C3%A9rica.png",
       "seccion": "FUTBOL"
     },
     {
@@ -464,7 +464,7 @@
       "urls": [
         "http://187.245.231.227:8000/play/a0si/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/odVx6Qk.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/PX%20Sports%20M%C3%A9xico.png",
       "seccion": "FUTBOL"
     },
     {
@@ -473,7 +473,7 @@
       "urls": [
         "http://38.252.208.34:40000/play/a0se/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/TNT%20Sports%20Chile.png",
       "seccion": "FUTBOL"
     },
     {
@@ -482,7 +482,7 @@
       "urls": [
         "http://38.252.208.34:40000/play/a0mb/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0404.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/TNT%20Sports%20Premium%20Chile.png",
       "seccion": "FUTBOL"
     },
     {
@@ -491,7 +491,7 @@
       "urls": [
         "http://45.5.118.139:8000/play/a05p/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/tGSegwf.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/TUDN%20M%C3%A9xico.png",
       "seccion": "FUTBOL"
     },
     {
@@ -500,7 +500,7 @@
       "urls": [
         "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/TyC%20Sports%20Argentina.png",
       "seccion": "FUTBOL"
     },
     {
@@ -509,7 +509,7 @@
       "urls": [
         "http://45.186.254.75:8000/play/a08n/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/GR5yP8t.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Futbol/TyC%20Sports%20Latinoam%C3%A9rica.png",
       "seccion": "FUTBOL"
     },
     {
@@ -518,7 +518,7 @@
       "urls": [
         "https://streaming.onnethn.com/AMC/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/eIqVLpG.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/AMC.png",
       "seccion": "PELICULAS"
     },
     {
@@ -527,7 +527,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/KNH86Pb.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/AMC%20Series.png",
       "seccion": "PELICULAS"
     },
     {
@@ -536,7 +536,7 @@
       "urls": [
         "https://streaming.onnethn.com/AXN_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/SEAq1Zo.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/AXN.png",
       "seccion": "PELICULAS"
     },
     {
@@ -545,7 +545,7 @@
       "urls": [
         "https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/2SFbCY0.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Cinecanal.png",
       "seccion": "PELICULAS"
     },
     {
@@ -554,7 +554,7 @@
       "urls": [
         "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/jQN8dGw.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Cinemax.png",
       "seccion": "PELICULAS"
     },
     {
@@ -563,7 +563,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8"
       ],
-      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/513.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/DHE.png",
       "seccion": "PELICULAS"
     },
     {
@@ -572,7 +572,7 @@
       "urls": [
         "http://38.224.231.176:8000/play/a07f/index.m3u8"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Europa%20Europa.png",
       "seccion": "PELICULAS"
     },
     {
@@ -581,7 +581,7 @@
       "urls": [
         "http://38.224.231.176:8000/play/a09e/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Q5AhJrY.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Film%20%26%20Arts.png",
       "seccion": "PELICULAS"
     },
     {
@@ -590,7 +590,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/BBneTyq.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/FX.png",
       "seccion": "PELICULAS"
     },
     {
@@ -599,7 +599,7 @@
       "urls": [
         "https://streaming.onnethn.com/SONY_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/AJyvFDv.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Sony%20Channel.png",
       "seccion": "PELICULAS"
     },
     {
@@ -608,7 +608,7 @@
       "urls": [
         "http://177.234.218.66:8084/play/a07l/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/9atrqOq.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Sony%20Movies.png",
       "seccion": "PELICULAS"
     },
     {
@@ -617,7 +617,7 @@
       "urls": [
         "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Space.png",
       "seccion": "PELICULAS"
     },
     {
@@ -626,7 +626,7 @@
       "urls": [
         "https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/9XM4AEC.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Star%20Channel.png",
       "seccion": "PELICULAS"
     },
     {
@@ -635,7 +635,7 @@
       "urls": [
         "https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Cb2W5QY.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Studio%20Universal.png",
       "seccion": "PELICULAS"
     },
     {
@@ -644,7 +644,7 @@
       "urls": [
         "https://streaming.onnethn.com/TCM_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/vtGCzlq.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/TCM.png",
       "seccion": "PELICULAS"
     },
     {
@@ -653,7 +653,7 @@
       "urls": [
         "http://38.224.48.4:8000/play/a0ol/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/n0jeyY2.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/TNT.png",
       "seccion": "PELICULAS"
     },
     {
@@ -662,7 +662,7 @@
       "urls": [
         "https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Q0Bm7js.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/TNT%20Series.png",
       "seccion": "PELICULAS"
     },
     {
@@ -671,7 +671,7 @@
       "urls": [
         "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/qLTp2jn.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Universal%20TV.png",
       "seccion": "PELICULAS"
     },
     {
@@ -680,7 +680,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8"
       ],
-      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1219.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/USA%20Network.png",
       "seccion": "PELICULAS"
     },
     {
@@ -689,7 +689,7 @@
       "urls": [
         "http://45.186.254.75:8000/play/a012/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/3oXslzy.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peliculas/Warner%20Channel.png",
       "seccion": "PELICULAS"
     },
     {
@@ -698,7 +698,7 @@
       "urls": [
         "https://streaming.onnethn.com/ID/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/vm0mZUl.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Discovery%20ID.png",
       "seccion": "CULTURA"
     },
     {
@@ -707,7 +707,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/discoveryscience_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/6l1wdJA.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Discovery%20Science.png",
       "seccion": "CULTURA"
     },
     {
@@ -716,7 +716,7 @@
       "urls": [
         "http://45.186.254.75:8000/play/a0fp/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/4GLSKZO.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Discovery%20Theater.png",
       "seccion": "CULTURA"
     },
     {
@@ -725,7 +725,7 @@
       "urls": [
         "https://streaming.onnethn.com/TLC/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/gG9msEM.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Discovery%20TLC.png",
       "seccion": "CULTURA"
     },
     {
@@ -734,7 +734,7 @@
       "urls": [
         "https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/fOhvKMq.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Discovery%20Turbo.png",
       "seccion": "CULTURA"
     },
     {
@@ -743,7 +743,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a05w/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/jcM76YH.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Discovery%20World.png",
       "seccion": "CULTURA"
     },
     {
@@ -752,7 +752,7 @@
       "urls": [
         "http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/400974.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/2Wv9SEz.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/History%202.png",
       "seccion": "CULTURA"
     },
     {
@@ -761,7 +761,7 @@
       "urls": [
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/sC2tH5r.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/History%20Channel.png",
       "seccion": "CULTURA"
     },
     {
@@ -770,7 +770,7 @@
       "urls": [
         "https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/vOft2rw.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Love%20Nature.png",
       "seccion": "CULTURA"
     },
     {
@@ -779,7 +779,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/natgeo_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/kjkBhvk.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/National%20Geographic.png",
       "seccion": "CULTURA"
     },
     {
@@ -788,7 +788,7 @@
       "urls": [
         "http://187.102.210.46/sunchannel/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/4G2mhlo.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Cultura/Sun%20Channel.png",
       "seccion": "CULTURA"
     },
     {
@@ -797,7 +797,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a0bc/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/7u7TwKV.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO.png",
       "seccion": "HBO"
     },
     {
@@ -806,7 +806,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a04d/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/w6kLONX.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%202.png",
       "seccion": "HBO"
     },
     {
@@ -815,7 +815,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a0ba/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/VhxYQBI.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%20Family.png",
       "seccion": "HBO"
     },
     {
@@ -824,7 +824,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a07q/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/qDcQFGf.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%20Mundi.png",
       "seccion": "HBO"
     },
     {
@@ -833,7 +833,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a017/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/tzQ1bln.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%20Pop.png",
       "seccion": "HBO"
     },
     {
@@ -842,7 +842,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a06r/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/XphkcEm.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%20Signature.png",
       "seccion": "HBO"
     },
     {
@@ -851,7 +851,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a01d/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/Tp7Um8p.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%20Xtreme.png",
       "seccion": "HBO"
     },
     {
@@ -860,7 +860,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a0bd/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/TQjOeKO.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/HBO/HBO%2B%20Plus.png",
       "seccion": "HBO"
     },
     {
@@ -869,7 +869,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a04z/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/6xhXrdF.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Universal/Universal%20Cinema.png",
       "seccion": "UNIVERSAL+"
     },
     {
@@ -878,7 +878,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a04s/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/8JlhIEs.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Universal/Universal%20Comedy.png",
       "seccion": "UNIVERSAL+"
     },
     {
@@ -887,7 +887,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a05s/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/XEk5oMR.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Universal/Universal%20Crime.png",
       "seccion": "UNIVERSAL+"
     },
     {
@@ -896,7 +896,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a04p/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/6H9Rwir.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Universal/Universal%20Premiere.png",
       "seccion": "UNIVERSAL+"
     },
     {
@@ -905,7 +905,7 @@
       "urls": [
         "http://38.190.100.202:8000/play/a04r/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/0iFaYx9.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Universal/Universal%20Reality.png",
       "seccion": "UNIVERSAL+"
     },
     {
@@ -914,7 +914,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/d8ZTUSI.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Bandamax.png",
       "seccion": "VIX"
     },
     {
@@ -923,7 +923,7 @@
       "urls": [
         "http://187.245.231.227:8000/play/a0v4/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/5qNYRyw.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/De%20Pel%C3%ADcula.png",
       "seccion": "VIX"
     },
     {
@@ -932,7 +932,7 @@
       "urls": [
         "https://streaming.onnethn.com/GOLDEN_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/YSDAO2F.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Golden.png",
       "seccion": "VIX"
     },
     {
@@ -941,7 +941,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/F9Y2vIW.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Golden%20Edge.png",
       "seccion": "VIX"
     },
     {
@@ -950,7 +950,7 @@
       "urls": [
         "http://38.7.197.119:4000/play/a008/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/5sA66eS.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Golden%20Plus.png",
       "seccion": "VIX"
     },
     {
@@ -959,7 +959,7 @@
       "urls": [
         "https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/q7cPWEH.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Las%20Estrellas.png",
       "seccion": "VIX"
     },
     {
@@ -968,7 +968,7 @@
       "urls": [
         "http://177.234.218.66:8084/play/a07s/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/FpyseUz.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Telehit.png",
       "seccion": "VIX"
     },
     {
@@ -977,7 +977,7 @@
       "urls": [
         "http://177.234.218.66:8084/play/a071/index.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/4r6GG0s.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Telehit%20M%C3%BAsica.png",
       "seccion": "VIX"
     },
     {
@@ -986,7 +986,7 @@
       "urls": [
         "https://cablered.iptvperu.tv:1936/cablered/tlnovelas_new/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/caDwoaV.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/TL%20Novelas.png",
       "seccion": "VIX"
     },
     {
@@ -995,7 +995,7 @@
       "urls": [
         "https://streaming.onnethn.com/UNIVISION/playlist.m3u8"
       ],
-      "logoUrl": "https://i.imgur.com/hzLPW3U.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Univisi%C3%B3n.png",
       "seccion": "VIX"
     }
   ]
