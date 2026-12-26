@@ -189,24 +189,6 @@
       "seccion": "Perú"
     },
     {
-      "id": "21",
-      "nombre": "B4U Music APAC",
-      "urls": [
-        "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8"
-      ],
-      "logoUrl": "",
-      "seccion": "DORAMAS"
-    },
-    {
-      "id": "22",
-      "nombre": "CCTV-Storm Music",
-      "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
-      ],
-      "logoUrl": "",
-      "seccion": "DORAMAS"
-    },
-    {
       "id": "23",
       "nombre": "Coreano by CJ ENM",
       "urls": [
@@ -258,15 +240,6 @@
         "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8"
       ],
       "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Doramas/Mundo%20Series.png",
-      "seccion": "DORAMAS"
-    },
-    {
-      "id": "29",
-      "nombre": "Navez Mix TV",
-      "urls": [
-        "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8"
-      ],
-      "logoUrl": "",
       "seccion": "DORAMAS"
     },
     {
