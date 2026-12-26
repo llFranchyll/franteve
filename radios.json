@@ -6,7 +6,7 @@
       "urls": [
         "https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/rpp.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Noticias/RPP%20Noticias.png",
       "seccion": "Noticias"
     },
     {
@@ -15,7 +15,7 @@
       "urls": [
         "https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/exitosa-lima.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Noticias/Radio%20Exitosa.png",
       "seccion": "Noticias"
     },
     {
@@ -24,7 +24,7 @@
       "urls": [
         "https://cdnhd.iblups.com/hls/0773874174fd4eba8bb9eff741d190dc.m3u8"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/nacional.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Noticias/Radio%20Nacional.png",
       "seccion": "Noticias"
     },
     {
@@ -33,7 +33,7 @@
       "urls": [
         "https://panel.innovatestream.pe:10976/stream"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/maranon.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Noticias/Radio%20Mara%C3%B1%C3%B3n%20(Ja%C3%A9n).png",
       "seccion": "Noticias"
     },
     {
@@ -42,7 +42,7 @@
       "urls": [
         "https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/live.m3u8?property=aiir&_=548005"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/romantica.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Ritmo%20Rom%C3%A1ntica.png",
       "seccion": "Música"
     },
     {
@@ -51,7 +51,7 @@
       "urls": [
         "https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/onda.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Onda%20Cero.png",
       "seccion": "Música"
     },
     {
@@ -61,7 +61,7 @@
         "https://mdstrm.com/audio/5fada514fc16c006bd63370f/icecast.audio",
         "https://mdstrm.com/audio/5fada514fc16c006bd63370f/live.m3u8"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/corazon.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Radio%20Coraz%C3%B3n.png",
       "seccion": "Música"
     },
     {
@@ -70,7 +70,7 @@
       "urls": [
         "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/moda.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Moda.png",
       "seccion": "Música"
     },
     {
@@ -79,7 +79,7 @@
       "urls": [
         "https://mdstrm.com/audio/5fada54116646e098d97e6a5/live.m3u8"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/la-zona.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/La%20Zona.png",
       "seccion": "Música"
     },
     {
@@ -88,7 +88,7 @@
       "urls": [
         "https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/studio.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Studio%2092.png",
       "seccion": "Música"
     },
     {
@@ -97,7 +97,7 @@
       "urls": [
         "https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e274f40e6b9832e37633?aid=68386a6e44ba64f6064b25c9&pid=XCjk5jKHdZ70qhEDSmxLOrt4Wt4uFB3w&sid=vpseitxdPyRFvFeuL2tdzKVAaDfHpwnl&uid=G1y8SsWzwRbxxrlV6zfVsIuXp0yaVbCM&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1786742777112&ot=ZfUrOwFwCXCkowILFIRcSw&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e274f40e6b9832e37633&referer=https%3A%2F%2Fwww.radiosdelperu.com.pe%2F&listenerId=G1y8SsWzwRbxxrlV6zfVsIuXp0yaVbCM"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/planeta.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Planeta.png",
       "seccion": "Música"
     },
     {
@@ -106,7 +106,7 @@
       "urls": [
         "https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/panamericana.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Panamericana.png",
       "seccion": "Música"
     },
     {
@@ -116,7 +116,7 @@
         "https://mdstrm.com/audio/6839e261d2efddf5bfbc2d3d/live.m3u8",
         "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e261d2efddf5bfbc2d3d"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/radiomar.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Radiomar.png",
       "seccion": "Música"
     },
     {
@@ -125,7 +125,7 @@
       "urls": [
         "https://mdstrm.com/audio/5fad731fcf097a068af3c8f7/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/felicidad.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Radio%20Felicidad.png",
       "seccion": "Música"
     },
     {
@@ -134,7 +134,7 @@
       "urls": [
         "https://radioz.egostreaming.pe/radio/3e4f6a1b2c3d4e567890abcd/"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/z-lima.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Radio%20Z%20Rock%20%26%20Pop.png",
       "seccion": "Música"
     },
     {
@@ -143,7 +143,7 @@
       "urls": [
         "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/oxigeno.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Ox%C3%ADgeno.png",
       "seccion": "Música"
     },
     {
@@ -153,7 +153,7 @@
         "https://mdstrm.com/audio/5fada56fe4e09508207a7951/icecast.audio",
         "https://mdstrm.com/audio/5fada56fe4e09508207a7951/live.m3u8"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/la-mega-lima.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/MegaMix.png",
       "seccion": "Música"
     },
     {
@@ -164,7 +164,7 @@
         "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4/playlist.m3u8",
         "https://mdstrm.com/audio/6839e24cf4eacd81ada4e6b4/icecast.audio?property=radioscom"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/inolvidable.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/La%20Inolvidable.png",
       "seccion": "Música"
     },
     {
@@ -173,7 +173,7 @@
       "urls": [
         "https://tupanel.info:8780/stream"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/viva.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Viva%20FM.png",
       "seccion": "Música"
     },
     {
@@ -182,7 +182,7 @@
       "urls": [
         "https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9&pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUo&sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUI&uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u&es=pe-p1-p-e-xm2-audio.cdn.mdstrm.com&ote=1767062598351&ot=f8MpWy_qc1rzl0h33cbq6g&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e28eb3fdc597ac2e2e43&listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/magica-lima.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/M%C3%A1gica.png",
       "seccion": "Música"
     },
     {
@@ -191,7 +191,7 @@
       "urls": [
         "https://stream9.mexiserver.com:7122/stream?icy=http"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/generacion-kpop.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Generaci%C3%B3n%20KPOP.png",
       "seccion": "Música"
     },
     {
@@ -200,7 +200,7 @@
       "urls": [
         "https://stream.radiomelodia.com.pe:8000/radio.mp3"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/melodia-arequipa.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/Radio%20Melod%C3%ADa%20(Arequipa).png",
       "seccion": "Música"
     },
     {
@@ -209,7 +209,7 @@
       "urls": [
         "https://dattavolt.com/8164/stream"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/integridad-lima.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Musica/RRI.png",
       "seccion": "Música"
     },
     {
@@ -218,7 +218,7 @@
       "urls": [
         "https://karibena.egostreaming.pe/radio/6898b6e52d9e088a6de159/"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/la-karibena.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Cumbia/La%20Karibe%C3%B1a.png",
       "seccion": "Cumbia"
     },
     {
@@ -227,7 +227,7 @@
       "urls": [
         "https://lakalle.egostreaming.pe/radio/a7b9c3e4567f8d0123456789/"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/kalle.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Cumbia/La%20Kalle.png",
       "seccion": "Cumbia"
     },
     {
@@ -236,7 +236,7 @@
       "urls": [
         "https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8?property=aiir"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/nueva-q.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Cumbia/Nueva%20Q.png",
       "seccion": "Cumbia"
     },
     {
@@ -245,7 +245,7 @@
       "urls": [
         "https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/radio-cumbia-mix.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Cumbia/Radio%20Cumbia%20Mix.png",
       "seccion": "Cumbia"
     },
     {
@@ -254,7 +254,7 @@
       "urls": [
         "https://5c3fb01839654.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/ovacion-lima.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Deportes/Radio%20Ovaci%C3%B3n.png",
       "seccion": "Deportes"
     },
     {
@@ -264,7 +264,7 @@
         "https://raymistream.net/listen/perufolkradio/live",
         "http://live.radiofolkperu.com/listen/radiofolkperu/radio.mp3"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/folk.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Regional%20y%20Folklore/Peru%20Folk%20Radio.png",
       "seccion": "Regional y Folklore"
     },
     {
@@ -274,7 +274,7 @@
         "https://stream.zeno.fm/tu63bf6g31zuv",
         "https://stream.zeno.fm/gha201ba3d0uv"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/antena-sur.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Regional%20y%20Folklore/Antena%20Sur.png",
       "seccion": "Regional y Folklore"
     },
     {
@@ -283,7 +283,7 @@
       "urls": [
         "https://stream2.eistreaming.com:10995/"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/uno.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Regional%20y%20Folklore/Radio%20Uno%20(Tacna).png",
       "seccion": "Regional y Folklore"
     },
     {
@@ -292,7 +292,7 @@
       "urls": [
         "https://panel.innovatestream.pe:10989/stream"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/nova-trujillo.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Regional%20y%20Folklore/Radio%20Nova.png",
       "seccion": "Regional y Folklore"
     },
     {
@@ -301,7 +301,7 @@
       "urls": [
         "https://stream.zeno.fm/b8n644201ehvv"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/nuevo-tiempo-peru.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Religiosas/Nuevo%20Tiempo%20(Juliaca).png",
       "seccion": "Religiosas"
     },
     {
@@ -310,7 +310,7 @@
       "urls": [
         "http://dreamsiteradiocp4.com:8020/"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/maria.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Religiosas/Radio%20Mar%C3%ADa%20Per%C3%BA.png",
       "seccion": "Religiosas"
     },
     {
@@ -319,7 +319,7 @@
       "urls": [
         "https://alfa.betheltv.tv/radiobethel/1/icecast.audio"
       ],
-      "logoUrl": "https://cdn.instant.audio/images/logos/radios-com-pe/bethel.png",
+      "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/radio/Religiosas/Bethel%20Radio.png",
       "seccion": "Religiosas"
     }
   ]
