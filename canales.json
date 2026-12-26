@@ -8,7 +8,8 @@
       "urls": [
         "http://190.93.224.42/AMERICA-TV/index.m3u8",
         "http://181.224.255.210:8001/play/a0pj/index.m3u8?hls",
-        "http://200.59.191.177:8000/play/a0q0/index.m3u8?hls "
+        "http://200.59.191.177:8000/play/a0q0/index.m3u8?hls ",
+        "https://pelivechannelsdash-1.clarovideo.com/bpk-tv/AMERICAHD/dash_fk/index.mpd"
       ],
       "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Am%C3%A9rica%20Televisi%C3%B3n.png",
       "seccion": "PERÚ"
@@ -129,7 +130,8 @@
       "id": "14",
       "nombre": "Panamericana",
       "urls": [
-        "http://190.93.224.42/PANAMERICANA/index.m3u8"
+        "http://190.93.224.42/PANAMERICANA/index.m3u8",
+        "https://pelivechannelsdash-7.clarovideo.com/bpk-tv/PANAMERICANAHD/dash_fk/index.mpd"
       ],
       "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Panamericana.png",
       "seccion": "PERÚ"
@@ -156,7 +158,8 @@
       "id": "17",
       "nombre": "TV Perú Noticias",
       "urls": [
-        "http://38.52.200.209:8000/play/a02d/index.m3u8"
+        "http://38.52.200.209:8000/play/a02d/index.m3u8",
+        "https://pelivechannelsdash-7.clarovideo.com/bpk-tv/TVPERU73HD/dash_fk/index.mpd"
       ],
       "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/TV%20Per%C3%BA%20Noticias.png",
       "seccion": "PERÚ"
@@ -183,7 +186,8 @@
       "id": "20",
       "nombre": "Willax",
       "urls": [
-        "http://190.93.224.42/WILLAX/index.m3u8"
+        "http://190.93.224.42/WILLAX/index.m3u8",
+        "https://pelivechannelsdash-1.clarovideo.com/bpk-tv/WILLAXHD/dash_fk/index.mpd"
       ],
       "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Peru/Willax.png",
       "seccion": "PERÚ"
@@ -970,6 +974,861 @@
       ],
       "logoUrl": "https://raw.githubusercontent.com/llFranchyll/franteve/main/secciones/Vix/Univisi%C3%B3n.png",
       "seccion": "VIX"
+    },
+    {
+      "id": "111",
+      "nombre": "Mega",
+      "urls": [
+        "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0105.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "112",
+      "nombre": "Mega 2",
+      "urls": [
+        "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0109.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "113",
+      "nombre": "Canal 13",
+      "urls": [
+        "http://186.33.57.100:8000/play/a1yh/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0107.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "114",
+      "nombre": "13C",
+      "urls": [
+        "http://38.224.48.4:8000/play/a0ri/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0113.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "115",
+      "nombre": "TVN",
+      "urls": [
+        "https://iptv.bitred.cl/tvn/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0104.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "116",
+      "nombre": "Chilevision",
+      "urls": [
+        "http://38.7.197.119:4000/play/a01j/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/8YE6hdG.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "117",
+      "nombre": "Zona Latina",
+      "urls": [
+        "http://45.170.130.224:8000/play/a00x/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0111.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "118",
+      "nombre": "TV+",
+      "urls": [
+        "https://jireh-9-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0103.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "119",
+      "nombre": "La Red",
+      "urls": [
+        "http://38.7.197.119:4000/play/a01a/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0102.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "120",
+      "nombre": "NTV",
+      "urls": [
+        "http://38.7.197.119:4000/play/a01o/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0301.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "121",
+      "nombre": "ETC",
+      "urls": [
+        "http://38.224.48.4:8000/play/a0xd/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0302.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "122",
+      "nombre": "Canal 24 Horas",
+      "urls": [
+        "http://186.33.57.100:8000/play/a2sy/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0201.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "123",
+      "nombre": "T13 En Vivo",
+      "urls": [
+        "https://redirector.dps.live/hls/t13/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0214.png",
+      "seccion": "CHILE"
+    },
+    {
+      "id": "124",
+      "nombre": "Telefe",
+      "urls": [
+        "http://190.60.60.114:8000/play/a00r/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/fPZE8xv.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "125",
+      "nombre": "Canal Siete",
+      "urls": [
+        "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090558&extension=m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0001.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "126",
+      "nombre": "América TV",
+      "urls": [
+        "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/UsEdkaO.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "127",
+      "nombre": "El Nueve",
+      "urls": [
+        "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090564&extension=m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0004.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "128",
+      "nombre": "El Trece",
+      "urls": [
+        "https://livetrx01.vodgc.net/eltrecetv/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0003.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "129",
+      "nombre": "Net TV",
+      "urls": [
+        "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0006.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "130",
+      "nombre": "Todo Noticias",
+      "urls": [
+        "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090610&extension=m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0011.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "131",
+      "nombre": "A24",
+      "urls": [
+        "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0016.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "132",
+      "nombre": "C5N",
+      "urls": [
+        "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090586&extension=m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0012.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "133",
+      "nombre": "Canal 26",
+      "urls": [
+        "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+      ],
+      "logoUrl": "https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/720.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "134",
+      "nombre": "Crónica",
+      "urls": [
+        "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090576&extension=m3u8"
+      ],
+      "logoUrl": "https://foros.forounivers.com/uploads/monthly_2024_02/large.CrnicaTV.png.5e6ebaa11dc0248fe0054bb28a2893de.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "135",
+      "nombre": "LN+",
+      "urls": [
+        "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090574&extension=m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0015.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "136",
+      "nombre": "Paka Paka",
+      "urls": [
+        "http://chile.latamgo.xyz:80/play/8CKwIGQYmFJ1Gb436sz3q-tPCI-Wb_rT_x_M1RPMmMNosfGwhtoCDiHS4xNcO1Pn/m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0010.png",
+      "seccion": "ARGENTINA"
+    },
+    {
+      "id": "137",
+      "nombre": "Cable Noticias",
+      "urls": [
+        "http://186.33.57.100:8000/play/a27o/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/KYm3upY.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "138",
+      "nombre": "NTN24",
+      "urls": [
+        "https://stream1.bitred.cl/ntn24/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0212.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "139",
+      "nombre": "Caracol",
+      "urls": [
+        "http://200.50.155.180:8010/play/CARACOLHD/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "140",
+      "nombre": "Canal RCN",
+      "urls": [
+        "http://190.60.45.197:2222/play/a03f/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "141",
+      "nombre": "City TV",
+      "urls": [
+        "http://190.60.45.197:2222/play/a03q/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/KEHTmee.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "142",
+      "nombre": "Señal Colombia",
+      "urls": [
+        "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0004.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "143",
+      "nombre": "Telepacifico",
+      "urls": [
+        "https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0007.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "144",
+      "nombre": "Teleantioquia",
+      "urls": [
+        "http://190.60.45.197:2222/play/a03y/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/BaVUca9.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "145",
+      "nombre": "Telecaribe",
+      "urls": [
+        "http://190.60.45.197:2222/play/a046/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/FiH4Bwk.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "146",
+      "nombre": "Canal 1",
+      "urls": [
+        "http://190.60.45.197:2222/play/a03c/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/PAYs33u.png",
+      "seccion": "COLOMBIA"
+    },
+    {
+      "id": "147",
+      "nombre": "Azteca UNO",
+      "urls": [
+        "http://201.174.175.3:8000/play/a0k4/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/lKIehwC.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "148",
+      "nombre": "Azteca 7",
+      "urls": [
+        "http://45.171.64.30:2000/play/a00i/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/7RJasrw.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "149",
+      "nombre": "Canal 5",
+      "urls": [
+        "http://45.171.64.30:2000/play/a038/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/8yrUUhp.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "150",
+      "nombre": "ADN Noticias",
+      "urls": [
+        "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?PlaylistM3UCL"
+      ],
+      "logoUrl": "https://images.pluto.tv/channels/646ccd3681844c000974d6f4/colorLogoPNG_1785346155200.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "151",
+      "nombre": "Canal Once",
+      "urls": [
+        "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/wbhRqNW.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "152",
+      "nombre": "Milenio TV",
+      "urls": [
+        "https://jmp2.uk/plu-652e922db4b047000825f975.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/DKipXqm.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "153",
+      "nombre": "Canal 6 Multimedios",
+      "urls": [
+        "https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/OcQW9uN.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "154",
+      "nombre": "Las Estrellas",
+      "urls": [
+        "https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/ILsOgIY.png",
+      "seccion": "MÉXICO"
+    },
+    {
+      "id": "155",
+      "nombre": "C9N",
+      "urls": [
+        "https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/U59XdyU.png",
+      "seccion": "PARAGUAY"
+    },
+    {
+      "id": "156",
+      "nombre": "La Tele",
+      "urls": [
+        "http://158.172.217.18:8000/play/a00j/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/pCc6WIp.png",
+      "seccion": "PARAGUAY"
+    },
+    {
+      "id": "157",
+      "nombre": "Paraguay TV",
+      "urls": [
+        "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/w35jWyH.png",
+      "seccion": "PARAGUAY"
+    },
+    {
+      "id": "158",
+      "nombre": "SNT",
+      "urls": [
+        "https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/1mI54ih.png",
+      "seccion": "PARAGUAY"
+    },
+    {
+      "id": "159",
+      "nombre": "Trece",
+      "urls": [
+        "https://tv.mitvparaguay.com/hls?id=trece&type=hls"
+      ],
+      "logoUrl": "https://i.imgur.com/GVTbRus.png",
+      "seccion": "PARAGUAY"
+    },
+    {
+      "id": "160",
+      "nombre": "Unicanal",
+      "urls": [
+        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/c2Vf5lP.png",
+      "seccion": "PARAGUAY"
+    },
+    {
+      "id": "161",
+      "nombre": "Ecuavisa",
+      "urls": [
+        "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist_dvr.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/rSMui75.png",
+      "seccion": "ECUADOR"
+    },
+    {
+      "id": "162",
+      "nombre": "Ecuador TV",
+      "urls": [
+        "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Zg8sVTO.png",
+      "seccion": "ECUADOR"
+    },
+    {
+      "id": "163",
+      "nombre": "Gamavisión",
+      "urls": [
+        "http://186.33.57.100:8000/play/a19i/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/XOYxCeD.png",
+      "seccion": "ECUADOR"
+    },
+    {
+      "id": "164",
+      "nombre": "RTS",
+      "urls": [
+        "http://186.33.57.100:8000/play/a19l/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/0CYxOnP.png",
+      "seccion": "ECUADOR"
+    },
+    {
+      "id": "165",
+      "nombre": "TC Televisión",
+      "urls": [
+        "http://186.33.57.100:8000/play/a2bn/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/F0QBKKN.png",
+      "seccion": "ECUADOR"
+    },
+    {
+      "id": "166",
+      "nombre": "Teleamazonas",
+      "urls": [
+        "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/aXftxd6.png",
+      "seccion": "ECUADOR"
+    },
+    {
+      "id": "167",
+      "nombre": "Bolivia TV",
+      "urls": [
+        "http://190.181.61.93:8000/play/a001/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/z6W6Lsf.png",
+      "seccion": "BOLIVIA"
+    },
+    {
+      "id": "168",
+      "nombre": "Bolivision",
+      "urls": [
+        "http://190.181.61.93:8000/play/a00j/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/4USpDax.png",
+      "seccion": "BOLIVIA"
+    },
+    {
+      "id": "169",
+      "nombre": "Unitel",
+      "urls": [
+        "http://190.181.61.93:8000/play/1909/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/ExpVRZ4.png",
+      "seccion": "BOLIVIA"
+    },
+    {
+      "id": "170",
+      "nombre": "Red Uno",
+      "urls": [
+        "http://190.181.61.93:8000/play/a002/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/wfNaEV9.png",
+      "seccion": "BOLIVIA"
+    },
+    {
+      "id": "171",
+      "nombre": "PAT",
+      "urls": [
+        "http://186.33.57.100:8000/play/a1vm/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/gED75ZK.png",
+      "seccion": "BOLIVIA"
+    },
+    {
+      "id": "172",
+      "nombre": "RTP",
+      "urls": [
+        "https://rtp.noxun.net/hls/stream.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/BTtuJ4n.png",
+      "seccion": "BOLIVIA"
+    },
+    {
+      "id": "173",
+      "nombre": "Canal 2",
+      "urls": [
+        "http://45.182.22.53:8000/play/a0ag/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/JvUO2Pe.png",
+      "seccion": "EL SALVADOR"
+    },
+    {
+      "id": "174",
+      "nombre": "Canal 4",
+      "urls": [
+        "http://45.182.22.53:8000/play/a07l/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/DCPGLG1.png",
+      "seccion": "EL SALVADOR"
+    },
+    {
+      "id": "175",
+      "nombre": "Canal 6",
+      "urls": [
+        "http://45.182.22.53:8000/play/a09a/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/7gPQh39.png",
+      "seccion": "EL SALVADOR"
+    },
+    {
+      "id": "176",
+      "nombre": "Canal 12",
+      "urls": [
+        "http://45.182.22.53:8000/play/a09b/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/XpjBKhb.png",
+      "seccion": "EL SALVADOR"
+    },
+    {
+      "id": "177",
+      "nombre": "Canal 21",
+      "urls": [
+        "https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Jyx5NZj.png",
+      "seccion": "EL SALVADOR"
+    },
+    {
+      "id": "178",
+      "nombre": "TV Max",
+      "urls": [
+        "http://181.78.121.15:8000/play/a00i/index.m3u8"
+      ],
+      "logoUrl": "https://directostv.teleame.com/wp-content/uploads/2016/06/TV-Max-en-vivo-Online-696x385.png",
+      "seccion": "PANAMÁ"
+    },
+    {
+      "id": "179",
+      "nombre": "TVN",
+      "urls": [
+        "http://181.78.121.15:8000/play/a00k/index.m3u8"
+      ],
+      "logoUrl": "https://directostv.teleame.com/wp-content/uploads/2016/06/TVN-Panam%C3%A1-en-vivo-Online-696x385.png",
+      "seccion": "PANAMÁ"
+    },
+    {
+      "id": "180",
+      "nombre": "RPC",
+      "urls": [
+        "http://181.78.121.15:8000/play/a00j/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/0jojpSl.png",
+      "seccion": "PANAMÁ"
+    },
+    {
+      "id": "181",
+      "nombre": "Telemetro",
+      "urls": [
+        "http://181.78.121.15:8000/play/a001/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/JFH3sOk.png",
+      "seccion": "PANAMÁ"
+    },
+    {
+      "id": "182",
+      "nombre": "Canal 6 Repretel",
+      "urls": [
+        "http://45.182.22.53:8000/play/a09m/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/rZavPPc.png",
+      "seccion": "COSTA RICA"
+    },
+    {
+      "id": "183",
+      "nombre": "Canal 7 Repretel",
+      "urls": [
+        "http://45.182.22.53:8000/play/a08q/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/6BHQ53j.png",
+      "seccion": "COSTA RICA"
+    },
+    {
+      "id": "184",
+      "nombre": "Multimedios Canal 8",
+      "urls": [
+        "https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/GcOUcqq.png",
+      "seccion": "COSTA RICA"
+    },
+    {
+      "id": "185",
+      "nombre": "Canal 11 Repretel",
+      "urls": [
+        "http://45.182.22.53:8000/play/a09n/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/9uBN2Lf.png",
+      "seccion": "COSTA RICA"
+    },
+    {
+      "id": "186",
+      "nombre": "Cartoonito",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/4rAj1Wj.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "187",
+      "nombre": "Cartoon Network",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/nU0dGRJ.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "188",
+      "nombre": "Discovery Kids",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/discoverykids_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/aQoAV77.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "189",
+      "nombre": "Baby TV",
+      "urls": [
+        "https://streaming.onnethn.com/BABY_TV/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/vsR8kLn.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "190",
+      "nombre": "Disney Channel",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/disneychannel_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0304.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "191",
+      "nombre": "Disney Jr.",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/disneyjunior_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://foros.forounivers.com/uploads/monthly_2024_08/small.disneyjr.png.bbcff297cf62aca4b39b523aa15a355e.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "192",
+      "nombre": "Nickelodeon",
+      "urls": [
+        "http://190.93.224.42/NICK/index.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "193",
+      "nombre": "Nick Jr.",
+      "urls": [
+        "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0307.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "194",
+      "nombre": "Dreamworks",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/dreamworks.stream/playlist.m3u8"
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0309.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "195",
+      "nombre": "Plim Plim",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/plimplim.stream/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/yxqYnSA.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "196",
+      "nombre": "Tooncast",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/Cablered/Tooncast/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/24jtSNy.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "197",
+      "nombre": "ZooMoo",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/zoomoo_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/0Tz5nDx.png",
+      "seccion": "KIDS"
+    },
+    {
+      "id": "198",
+      "nombre": "Discovery H&H",
+      "urls": [
+        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/ySbslmv.png",
+      "seccion": "ENTRETENIMIENTO"
+    },
+    {
+      "id": "199",
+      "nombre": "Azteca Internacional",
+      "urls": [
+        "https://jmp2.uk/plu-646cce4d1593940008a33f09.m3u8"
+      ],
+      "logoUrl": "https://images.pluto.tv/channels/646cce4d1593940008a33f09/colorLogoPNG.png",
+      "seccion": "ENTRETENIMIENTO"
+    },
+    {
+      "id": "200",
+      "nombre": "HGTV",
+      "urls": [
+        "https://cablered.iptvperu.tv:1936/cablered/HGTV_new/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/EVDiBBV.png",
+      "seccion": "ENTRETENIMIENTO"
+    },
+    {
+      "id": "201",
+      "nombre": "Canal Claro",
+      "urls": [
+        "http://45.182.22.53:8000/play/a07r/index.m3u8"
+      ],
+      "logoUrl": "https://images.pluto.tv/channels/68224482c5d53e1351aaf2f2/colorLogoPNG.png",
+      "seccion": "ENTRETENIMIENTO"
+    },
+    {
+      "id": "202",
+      "nombre": "MTV",
+      "urls": [
+        "https://streaming.onnethn.com/MTV/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/UAkamTw.png",
+      "seccion": "MÚSICA"
+    },
+    {
+      "id": "203",
+      "nombre": "HTV",
+      "urls": [
+        "https://streaming.onnethn.com/HTV/playlist.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/Xz3ZHdj.png",
+      "seccion": "MÚSICA"
+    },
+    {
+      "id": "204",
+      "nombre": "Concert Channel",
+      "urls": [
+        "http://45.182.22.53:8000/play/a0c5/index.m3u8"
+      ],
+      "logoUrl": "https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png",
+      "seccion": "MÚSICA"
+    },
+    {
+      "id": "205",
+      "nombre": "Sin Limites",
+      "urls": [
+        "http://45.171.64.30:6060/play/a010/index.m3u8"
+      ],
+      "logoUrl": "https://i.imgur.com/AZg5OK8.png",
+      "seccion": "MÚSICA"
     }
   ]
 }
