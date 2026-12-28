@@ -1,6 +1,6 @@
 {
-  "activo": true,
-  "mensaje": "Estamos actualizando los canales. Volvemos en unos minutos.",
+  "activo": false,
+  "mensaje": "Nueva actualización pendiente. Actualice la versión de la aplicación.",
   "canales": [
     {
       "id": "1",
